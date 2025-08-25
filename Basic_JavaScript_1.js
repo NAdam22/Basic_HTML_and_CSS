@@ -1,0 +1,1 @@
+alert("Welcome to my Basic HTML and JavaScript Page!");
